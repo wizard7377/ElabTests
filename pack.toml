@@ -1,0 +1,10 @@
+[custom.all.ElabTests]
+type = "local"
+path = "."
+ipkg = "ElabTests.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.ElabTests-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"
